@@ -1,0 +1,797 @@
+[
+  {
+    "name_en": "Splatter Jacket Grey",
+    "name_fr": "Veste Splatter Grise",
+    "name_ar": "جاكيت سبلاتر رمادي",
+    "category": "vestes",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/veste-splatter-gris.webp",
+    "instagram_post": "https://www.instagram.com/p/DhLIlbSDavY/",
+    "post_date": "2026-12-20"
+  },
+  {
+    "name_en": "Splatter Jacket Burgundy",
+    "name_fr": "Veste Splatter Bordeaux",
+    "name_ar": "جاكيت سبلاتر عنابي",
+    "category": "vestes",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/veste-splatter-bordeaux.webp",
+    "instagram_post": "https://www.instagram.com/p/DhLGfxFDW9W/",
+    "post_date": "2026-12-20"
+  },
+  {
+    "name_en": "Splatter Jacket Black",
+    "name_fr": "Veste Splatter Noire",
+    "name_ar": "جاكيت سبلاتر أسود",
+    "category": "vestes",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/veste-splatter-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DhJDIcBjbbc/",
+    "post_date": "2026-12-19"
+  },
+  {
+    "name_en": "Kaki Jacquard Jacket",
+    "name_fr": "Veste Jacquard Kaki",
+    "name_ar": "جاكيت جاكار كاكي",
+    "category": "vestes",
+    "price": 8900,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/veste-jacquard-kaki.webp",
+    "instagram_post": "https://www.instagram.com/p/DQmbv9ADU4F/",
+    "post_date": "2025-11-03"
+  },
+  {
+    "name_en": "Silver Jacquard Jacket",
+    "name_fr": "Veste Jacquard Argent",
+    "name_ar": "جاكيت جاكار فضي",
+    "category": "vestes",
+    "price": 8900,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/veste-jacquard-argent.webp",
+    "instagram_post": "https://www.instagram.com/p/DQmbiCcjRnS/",
+    "post_date": "2025-11-03"
+  },
+  {
+    "name_en": "Cream Jacquard Jacket",
+    "name_fr": "Veste Jacquard Crème",
+    "name_ar": "جاكيت جاكار كريمي",
+    "category": "vestes",
+    "price": 8900,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/veste-jacquard-creme.webp",
+    "instagram_post": "https://www.instagram.com/p/DQmbdZtjQsh/",
+    "post_date": "2025-11-03"
+  },
+  {
+    "name_en": "Black Leather R Jacket",
+    "name_fr": "Veste Cuir R Noire",
+    "name_ar": "جاكيت جلد R أسود",
+    "category": "vestes",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/veste-cuir-r-noire.webp",
+    "instagram_post": "https://www.instagram.com/p/DQKWY3yjaKJ/",
+    "post_date": "2025-10-23"
+  },
+  {
+    "name_en": "Flame Leather Jacket",
+    "name_fr": "Veste Cuir Flammes",
+    "name_ar": "جاكيت جلد بنقشة اللهب",
+    "category": "vestes",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/veste-cuir-flammes.webp",
+    "instagram_post": "https://www.instagram.com/p/DP7BHnhDfJ6/",
+    "post_date": "2025-10-17"
+  },
+  {
+    "name_en": "PATRÓN Hoodie White",
+    "name_fr": "Hoodie PATRÓN Blanc",
+    "name_ar": "هودي باترون أبيض",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-patron-blanc.webp",
+    "instagram_post": "https://www.instagram.com/p/DRIBKbojUvm/",
+    "post_date": "2025-11-16"
+  },
+  {
+    "name_en": "PATRÓN Hoodie Black",
+    "name_fr": "Hoodie PATRÓN Noir",
+    "name_ar": "هودي باترون أسود",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-patron-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DRIBEFQjfZ8/",
+    "post_date": "2025-11-16"
+  },
+  {
+    "name_en": "PATRÓN Rhinestone Hoodie",
+    "name_fr": "Hoodie PATRÓN Strass",
+    "name_ar": "هودي باترون بالكريستال",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-patron-strass.webp",
+    "instagram_post": "https://www.instagram.com/p/DRIA7Oyjc1h/",
+    "post_date": "2025-11-16"
+  },
+  {
+    "name_en": "PATRÓN Hoodie Charcoal",
+    "name_fr": "Hoodie PATRÓN Anthracite",
+    "name_ar": "هودي باترون رمادي غامق",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-patron-gris.webp",
+    "instagram_post": "https://www.instagram.com/p/DRIA3klDcWJ/",
+    "post_date": "2025-11-16"
+  },
+  {
+    "name_en": "HYPE Emblem Hoodie Grey",
+    "name_fr": "Hoodie HYPE Emblème Gris",
+    "name_ar": "هودي هايب رمادي",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-hype-gris.webp",
+    "instagram_post": "https://www.instagram.com/p/DRIAye8jRDV/",
+    "post_date": "2025-11-16"
+  },
+  {
+    "name_en": "HYPE Emblem Hoodie Black",
+    "name_fr": "Hoodie HYPE Emblème Noir",
+    "name_ar": "هودي هايب أسود",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-hype-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DRIAtJDjUte/",
+    "post_date": "2025-11-16"
+  },
+  {
+    "name_en": "Private Archive Hoodie",
+    "name_fr": "Hoodie Private Archive",
+    "name_ar": "هودي برايفت أرشيف",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-private-archive.webp",
+    "instagram_post": "https://www.instagram.com/p/DRIAoybDSIE/",
+    "post_date": "2025-11-16"
+  },
+  {
+    "name_en": "Enjoy Washed Hoodie Navy",
+    "name_fr": "Hoodie Enjoy Délavé Marine",
+    "name_ar": "هودي إنچوي أزرق مغسول",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-enjoy-marine.webp",
+    "instagram_post": "https://www.instagram.com/p/DRVAyXkDdMn/",
+    "post_date": "2025-11-21"
+  },
+  {
+    "name_en": "Enjoy Washed Hoodie Brown",
+    "name_fr": "Hoodie Enjoy Délavé Marron",
+    "name_ar": "هودي إنچوي بني مغسول",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-enjoy-marron.webp",
+    "instagram_post": "https://www.instagram.com/p/DRVAiC4jXGq/",
+    "post_date": "2025-11-21"
+  },
+  {
+    "name_en": "23 Zip Hoodie Navy",
+    "name_fr": "Hoodie Zippé 23 Marine",
+    "name_ar": "هودي بسحاب 23 كحلي",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-23-marine.webp",
+    "instagram_post": "https://www.instagram.com/p/DQ5DmvwDXzO/",
+    "post_date": "2025-11-10"
+  },
+  {
+    "name_en": "KINGDOM Waffle Hoodie Black",
+    "name_fr": "Hoodie KINGDOM Waffle Noir",
+    "name_ar": "هودي كينغدوم أسود",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-kingdom-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DQ4n-YLDeep/",
+    "post_date": "2025-11-10"
+  },
+  {
+    "name_en": "KINGDOM Waffle Hoodie Grey",
+    "name_fr": "Hoodie KINGDOM Waffle Gris",
+    "name_ar": "هودي كينغدوم رمادي",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-kingdom-gris.webp",
+    "instagram_post": "https://www.instagram.com/p/DQ4nyGkDbv3/",
+    "post_date": "2025-11-10"
+  },
+  {
+    "name_en": "Hollywood Hideout Hoodie",
+    "name_fr": "Hoodie Hollywood Hideout",
+    "name_ar": "هودي هوليوود هيدآوت",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-hollywood.webp",
+    "instagram_post": "https://www.instagram.com/p/DQHapmaiFoT/",
+    "post_date": "2025-10-22"
+  },
+  {
+    "name_en": "Tribal Flames Hoodie Black",
+    "name_fr": "Hoodie Flammes Tribales Noir",
+    "name_ar": "هودي لهب أسود",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-flammes-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DS5LncYjYJw/",
+    "post_date": "2025-12-30"
+  },
+  {
+    "name_en": "Tribal Flames Hoodie White",
+    "name_fr": "Hoodie Flammes Tribales Blanc",
+    "name_ar": "هودي لهب أبيض",
+    "category": "hoodies",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/hoodie-flammes-blanc.webp",
+    "instagram_post": "https://www.instagram.com/p/DS5LgiSjTfs/",
+    "post_date": "2025-12-30"
+  },
+  {
+    "name_en": "Ultra Jogger Grey Side Stripe",
+    "name_fr": "Jogger Ultra Gris Bandes",
+    "name_ar": "جوجر ألترا رمادي بخطوط",
+    "category": "pantalons",
+    "price": 6400,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/jogger-ultra-gris-bandes.webp",
+    "instagram_post": "https://www.instagram.com/p/DUNiUexDQUf/",
+    "post_date": "2026-02-01"
+  },
+  {
+    "name_en": "Ultra Jogger Grey 7",
+    "name_fr": "Jogger Ultra Gris 7",
+    "name_ar": "جوجر ألترا رمادي 7",
+    "category": "pantalons",
+    "price": 6400,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/jogger-ultra-gris-7.webp",
+    "instagram_post": "https://www.instagram.com/p/DUNiISTDd5c/",
+    "post_date": "2026-02-01"
+  },
+  {
+    "name_en": "Ultra Jogger Black Piping",
+    "name_fr": "Jogger Ultra Noir Liserés",
+    "name_ar": "جوجر ألترا أسود بحواشي",
+    "category": "pantalons",
+    "price": 6400,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/jogger-ultra-noir-liseres.webp",
+    "instagram_post": "https://www.instagram.com/p/DUNh_jQDaTG/",
+    "post_date": "2026-02-01"
+  },
+  {
+    "name_en": "Ultra Jogger Black Side Stripe",
+    "name_fr": "Jogger Ultra Noir Bande Blanche",
+    "name_ar": "جوجر ألترا أسود بخط أبيض",
+    "category": "pantalons",
+    "price": 6400,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/jogger-ultra-noir-raye.webp",
+    "instagram_post": "https://www.instagram.com/p/DUT79SwjTyA/",
+    "post_date": "2026-02-03"
+  },
+  {
+    "name_en": "Ultra Jogger Cream Stitch",
+    "name_fr": "Jogger Ultra Beige Surpiqûres",
+    "name_ar": "جوجر ألترا بيج بخياطة",
+    "category": "pantalons",
+    "price": 6400,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/jogger-ultra-beige.webp",
+    "instagram_post": "https://www.instagram.com/p/DUQZ-GxDeOI/",
+    "post_date": "2026-02-02"
+  },
+  {
+    "name_en": "Ultra Jogger Light Grey Paisley",
+    "name_fr": "Jogger Ultra Gris Clair Paisley",
+    "name_ar": "جوجر ألترا رمادي فاتح",
+    "category": "pantalons",
+    "price": 6400,
+    "price_note": "from post caption",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/jogger-ultra-gris-clair.webp",
+    "instagram_post": "https://www.instagram.com/p/DUQayZnDTIS/",
+    "post_date": "2026-02-02"
+  },
+  {
+    "name_en": "Extra Baggy Jeans Washed Black",
+    "name_fr": "Jean Extra Baggy Délavé Noir",
+    "name_ar": "جينز إكسترا باغي أسود مغسول",
+    "category": "pantalons",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/extra-baggy-delave-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DS2zcFBDdeQ/",
+    "post_date": "2025-12-29"
+  },
+  {
+    "name_en": "Extra Baggy Jeans Grey",
+    "name_fr": "Jean Extra Baggy Gris",
+    "name_ar": "جينز إكسترا باغي رمادي",
+    "category": "pantalons",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/extra-baggy-gris.webp",
+    "instagram_post": "https://www.instagram.com/p/DS2zXU7jfqh/",
+    "post_date": "2025-12-29"
+  },
+  {
+    "name_en": "Extra Baggy Jeans Black",
+    "name_fr": "Jean Extra Baggy Noir",
+    "name_ar": "جينز إكسترا باغي أسود",
+    "category": "pantalons",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/extra-baggy-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DS2yVCEjYph/",
+    "post_date": "2025-12-29"
+  },
+  {
+    "name_en": "Extra Baggy Jeans Indigo",
+    "name_fr": "Jean Extra Baggy Indigo",
+    "name_ar": "جينز إكسترا باغي نيلي",
+    "category": "pantalons",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/extra-baggy-indigo.webp",
+    "instagram_post": "https://www.instagram.com/p/DS2yQ67DZiQ/",
+    "post_date": "2025-12-29"
+  },
+  {
+    "name_en": "Baggy Jeans Raw Denim",
+    "name_fr": "Jean Baggy Brut",
+    "name_ar": "جينز باغي خام",
+    "category": "pantalons",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "36"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/baggy-jeans-brut.webp",
+    "instagram_post": "https://www.instagram.com/p/DQSHprkjXcT/",
+    "post_date": "2025-10-26"
+  },
+  {
+    "name_en": "Black Pleated Trousers",
+    "name_fr": "Pantalon Plissé Noir",
+    "name_ar": "بنطلون أسود بكسرات",
+    "category": "pantalons",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "to confirm",
+    "visible_on_site": false,
+    "image": "assets/img/insta/pantalon-plisse-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DVqwUHqjWJh/",
+    "post_date": "2026-03-09"
+  },
+  {
+    "name_en": "Dead Next Tracksuit Grey",
+    "name_fr": "Ensemble Dead Next Gris",
+    "name_ar": "طقم ديد نكست رمادي",
+    "category": "ensembles",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/ensemble-dead-next-gris.webp",
+    "instagram_post": "https://www.instagram.com/p/DhGXrkHNbKW/",
+    "post_date": "2026-12-18"
+  },
+  {
+    "name_en": "Above Limits Tracksuit Black",
+    "name_fr": "Ensemble Above Limits Noir",
+    "name_ar": "طقم أبوف ليميتس أسود",
+    "category": "ensembles",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/ensemble-abovelimits-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DSc-AfLjcx6/",
+    "post_date": "2025-12-19"
+  },
+  {
+    "name_en": "Above Limits Tracksuit Grey",
+    "name_fr": "Ensemble Above Limits Gris",
+    "name_ar": "طقم أبوف ليميتس رمادي",
+    "category": "ensembles",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/ensemble-abovelimits-gris.webp",
+    "instagram_post": "https://www.instagram.com/p/DSc97RoDbyG/",
+    "post_date": "2025-12-19"
+  },
+  {
+    "name_en": "Dragon Tracksuit Black",
+    "name_fr": "Ensemble Dragon Noir",
+    "name_ar": "طقم دراغون أسود",
+    "category": "ensembles",
+    "price": 10000,
+    "price_note": "from post caption (single item price)",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": true,
+    "image": "assets/img/insta/ensemble-dragon-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DSdMvVZjU17/",
+    "post_date": "2025-12-19"
+  },
+  {
+    "name_en": "Brown Linen Set",
+    "name_fr": "Ensemble Lin Marron",
+    "name_ar": "طقم كتان بني",
+    "category": "ensembles",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/ensemble-lin-marron.webp",
+    "instagram_post": "https://www.instagram.com/p/DVqwwd6DQop/",
+    "post_date": "2026-03-09"
+  },
+  {
+    "name_en": "Black Linen Set",
+    "name_fr": "Ensemble Lin Noir",
+    "name_ar": "طقم كتان أسود",
+    "category": "ensembles",
+    "price": 0,
+    "price_note": "not in caption - to confirm",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizes_note": "from post caption",
+    "visible_on_site": false,
+    "image": "assets/img/insta/ensemble-lin-noir.webp",
+    "instagram_post": "https://www.instagram.com/p/DVqwq70jcD6/",
+    "post_date": "2026-03-09"
+  }
+]
