@@ -46,6 +46,7 @@ create table if not exists public.products (
   price numeric(10,2) not null check (price >= 0),
   discount_percent integer not null default 0 check (discount_percent between 0 and 90),
   image_url text,
+  images text[] not null default '{}',
   sizes text[] not null default array['S','M','L','XL']::text[] check (cardinality(sizes) between 1 and 12),
   is_active boolean not null default true,
   is_featured boolean not null default false,
@@ -53,6 +54,8 @@ create table if not exists public.products (
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
+
+alter table public.products add column if not exists images text[] not null default '{}';
 
 create index if not exists products_category_id_idx on public.products (category_id);
 create index if not exists products_storefront_idx on public.products (is_active, sort_order, created_at desc);

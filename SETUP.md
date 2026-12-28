@@ -18,6 +18,7 @@ The store is one static file (`index.html`) plus Supabase for the catalog, photo
 1. In the Supabase dashboard open **SQL Editor → New query**.
 2. Paste the full contents of [`supabase/schema.sql`](supabase/schema.sql) and click **Run**.
    This creates the tables, row-level security, the order function, and the `product-images` storage bucket.
+   If you already ran `schema.sql` before the multiple-photos update, run [`supabase/upgrade-photos-cart.sql`](supabase/upgrade-photos-cart.sql) once in a new query to add the `images` column.
 3. (Optional, for a ready-made catalog) Open a new query, paste [`supabase/seed.sql`](supabase/seed.sql), and click **Run**. It adds 4 categories and 41 products scanned from the boutique Instagram, with the photos in `assets/img/insta/`. 10 products are visible with the price from the post caption. 31 products (named in the captions but without a price) are added **hidden**: open `#admin` → **Products**, set the price, and switch them to visible.
 
 ## 3. Set your owner email
@@ -69,7 +70,7 @@ When these three fields are filled, the store switches from preview mode to live
 
 ## 6. Host it for free
 
-Upload the whole folder (`index.html`, `assets/`, and this guide if you want) to any static host:
+Upload the whole folder (`index.html`, `assets/`, `_headers`, `vercel.json`, and this guide if you want) to any static host:
 
 - **Netlify Drop** — drag the folder onto [app.netlify.com/drop](https://app.netlify.com/drop).
 - **Cloudflare Pages** — create a Pages project and upload the folder.
@@ -114,6 +115,10 @@ Preview mode turns off automatically as soon as `SUPABASE_URL` and `SUPABASE_ANO
 ## Notes
 
 - **Free Supabase projects pause after inactivity.** If the store has been idle for a long time, open the Supabase dashboard and restore the project.
+- **Speed and cache headers:** `_headers` (for Netlify and Cloudflare Pages) and `vercel.json` (for Vercel) give the fonts, catalog photos, and `supabase.js` a one-year cache, and send security headers (including `frame-ancestors`). GitHub Pages ignores both files and keeps its fixed 10-minute cache. If you want the one-year cache, host the same folder on Cloudflare Pages or Netlify.
+- **Content Security Policy:** `index.html` has a CSP `<meta>` tag. It allows scripts and styles from the site and the page itself, images from the site or any HTTPS address, and data only to the Supabase project in `NIDOU_CONFIG`. If you move to another Supabase project, update the Supabase address in the `<meta>` tag, `_headers`, and `vercel.json`.
+- **Photos:** `assets/img/insta/` holds the 900 px catalog photos plus `-240`, `-480`, and `-720` copies. The store picks the best size for each screen with `srcset`. Photos you add later from `#admin` upload as one file (resized to about 1600 px WebP).
+- **Readable code:** the CSS and the app script inside `index.html` are minified to keep the page small. The three config values at the top of `index.html` are still easy to edit. Make product and price changes in `#admin`, not in the code.
 - **Photos:** JPG, PNG, and WebP up to 12 MB are resized in the browser to about 1600 px WebP before upload to keep the store fast. GIFs up to 8 MB are uploaded as-is (use them only for small animations).
 - **To change the owner email later:** update `app_settings.admin_email`, create or use that auth user, and change `ADMIN_EMAIL` in `index.html`.
 - **Catalog photos:** `assets/img/insta/` holds the photos from the @boutique_nidou Instagram. `catalog-source.json` lists the source post of every product. The hero photos are Pexels stock; see [`CREDITS.md`](CREDITS.md).
